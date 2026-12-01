@@ -38,11 +38,11 @@ while True:
                     if option>=1 and option<=6:
                         match option:
                             case 1:
-                                sdm.SD.Add_New_Student()
+                                sdm.SD.Add_New_Student() 
                             case 2:
                                 sdm.SD.Search_Student()
                             case 3:
-                                pass
+                                sdm.SD.Update_Rrecords()
                             case 4:
                                 pass
                             case 5:

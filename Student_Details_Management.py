@@ -14,19 +14,40 @@ class Student_Details:
         print(self.database)
 
     def Search_Student(self):
-        self.Search_Id=input("Enter The Student Id: ")
-        self.Search_Name=input("Enter The Student Name: ")
-        self.find=self.database[(self.database["Roll_No"].astype(str)==self.Search_Id) 
+        print(("="*50),"\n")
+        Search_Id=input("Enter The Student Id: ")
+        Search_Name=input("Enter The Student Name: ")
+        find=self.database[(self.database["Roll_No"].astype(str)==Search_Id) 
                                 &
-                                (self.database["Name"].astype(str)==self.Search_Name)]
+                                (self.database["Name"].astype(str)==Search_Name)]
 
-        if self.find.empty:
+        if find.empty:
+            print(("="*50),"\n")
             print("The Student Record Not Found !...")
         else:
-            print(self.find)
+            print(("="*50))
+            print("The Student Details Founded !...")
+            print(("="*50),"\n")
+            Student_Data=find.to_string(index=False)
+            print(Student_Data)
 
     def Update_Rrecords(self):
-        pass
+        print(("="*50),"\n")
+        Search_Id=input("Enter The Student Id: ")
+        Search_Name=input("Enter The Student Name: ")
+        find=self.database[(self.database["Roll_No"].astype(str)==Search_Id)
+                           &
+                           (self.database["Name"].astype(str)==Search_Name)]
+        if find.empty:
+            print(("="*50),"\n")
+            print("The Student Record Not Found !...")
+        else:
+            print(("="*50))
+            print("The Student Details Founded !...")
+            print(("="*50),"\n")
+            Student_Data=find.to_string(index=False)
+            print(Student_Data)
+            
 
     def Delete_Records(self):
         pass
