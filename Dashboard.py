@@ -28,7 +28,7 @@ while True:
                     print("\tSTUDENT DETAILS MANAGEMENT\t")
                     print(("="*50),"\n")
                     print(  "1. Add New Student Record\n" \
-                            "2. Search Student Records"
+                            "2. Search Student Records\n"
                             "3. View All Student Records\n" \
                             "4. Update Student Records\n" \
                             "5. Delete Student Records\n" \
@@ -40,7 +40,7 @@ while True:
                             case 1:
                                 sdm.SD.Add_New_Student()
                             case 2:
-                                pass
+                                sdm.SD.Search_Student()
                             case 3:
                                 pass
                             case 4:
