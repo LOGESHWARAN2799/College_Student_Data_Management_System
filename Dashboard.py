@@ -42,11 +42,11 @@ while True:
                             case 2:
                                 sdm.SD.Search_Student()
                             case 3:
-                                sdm.SD.Update_Rrecords()
+                                sdm.SD.View_All_Student()
                             case 4:
-                                pass
+                                sdm.SD.Update_Rrecords()
                             case 5:
-                                pass
+                                sdm.SD.Delete_Records()
                             case 6:
                                 break
                             

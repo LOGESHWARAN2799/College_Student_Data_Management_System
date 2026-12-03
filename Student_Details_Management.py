@@ -8,9 +8,40 @@ class Student_Details:
         self.database=pd.read_csv("database/college_data.csv")
 
     def Add_New_Student(self):
+        
+        Student={"Roll_No":None,
+                 "Name":None,
+                 "Gender":None,
+                 "Department":None,
+                 "Year":None,
+                 "Attendance":None,
+                 "Maths":None,
+                 "Physics":None,
+                 "Core_Subject":None,
+                 "Lab":None,
+                 "Total_Marks":None,
+                 "Average_Marks":None,
+                 "Result":None}
+        for head in Student:
+            print("Enter",head," :")
+            v=input()
+            Student[head]=v
+
+        print(Student)
+        print("Enter The New Student Details Save 'Y' or Not 'N' ...")
+        save=str(input("Enter: "))
+        if save in 'yY':
+            New_DF=pd.DataFrame([Student])
+            self.database=pd.concat([self.database,New_DF],ignore_index=True)
+            self.database.to_csv("database/college_data.csv",index=False)
+
+            print("Saved")
+        else:
+            print("not Saved")
+
         print("Student added Seccess!")
 
-    def View_All_Dtudent(self):
+    def View_All_Student(self):
         print(self.database)
 
     def Search_Student(self):
